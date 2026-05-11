@@ -1,0 +1,1 @@
+﻿global using Hospital_System.Models;
